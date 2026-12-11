@@ -1,0 +1,27 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Персонажи Хогвартса</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+<header>
+    <h1>ПЕРСОНАЖИ ХОГВАРТСА</h1>
+    <div class="controls">
+        <input type="text" id="search-input" placeholder="Найти персонажа ...">
+        <label class="favorites-toggle">
+            <input type="checkbox" id="show-favorites">
+            Показать только избранных
+        </label>
+    </div>
+</header>
+
+<main>
+    <div id="characters-grid" class="characters-grid">
+        <p class="loading-msg">Загрузка персонажей...</p>
+    </div>
+</main>
+</body>
+</html>
